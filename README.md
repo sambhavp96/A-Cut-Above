@@ -2,9 +2,7 @@
 
 A Cut Above is a prototype for an autonomous lawn-mapping drone, built as a team course project for Software Design and Evolution in the MS in Software Engineering program at Villanova University, December 2025.
 
-This repository holds my part of the project: flight control, obstacle detection and automatic avoidance. The team's full prototype also included lawn mapping, which is not in this repository.
-
-The original repository is no longer available. This code was re-uploaded from a saved copy, so the commit history does not show how it was developed.
+This repository holds my part of the project: flight control, obstacle detection and automatic avoidance.
 
 ## What it does
 
