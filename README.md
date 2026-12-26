@@ -59,5 +59,3 @@ Both scripts connect to the simulator at `127.0.0.1:14550`.
 ## Limitations
 
 - The drone is simulated, and the video is a recording rather than a live drone camera, so the drone's movement does not change what the detector sees.
-- Distances are rough. The estimate assumes every object is 1.7 m tall and uses a focal length that was not calibrated.
-- Backing off always means moving south, whichever way the drone is facing.
